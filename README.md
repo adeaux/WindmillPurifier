@@ -1,7 +1,7 @@
 # Windmill Air Purifier for Home Assistant
 
 [![Validate](https://github.com/adeaux/WindmillPurifier/actions/workflows/validate.yml/badge.svg)](https://github.com/adeaux/WindmillPurifier/actions/workflows/validate.yml)
-[![hacs](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
+[![hacs](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz)
 
 A custom [Home Assistant](https://www.home-assistant.io/) integration that controls the
 [Windmill Air Purifier](https://windmillair.com/products/the-windmill-air-purifier)
@@ -63,7 +63,19 @@ add a new entry there to support another unit.
 
 ## Installation
 
+### HACS (recommended)
+
+Windmill Air Purifier is in the HACS default list.
+
+1. In Home Assistant, open **HACS** and search for **Windmill Air Purifier**,
+   or use this link:
+   [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=adeaux&repository=WindmillPurifier&category=integration)
+2. Download it, then **restart Home Assistant**.
+
 ### HACS (custom repository)
+
+Only needed if the integration doesn't show up in HACS search, for example on an
+older HACS install.
 
 1. HACS → three-dot menu → **Custom repositories** → add
    `https://github.com/adeaux/WindmillPurifier` with category **Integration**.
